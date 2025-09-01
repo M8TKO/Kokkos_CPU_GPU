@@ -1,0 +1,2 @@
+/home/petricic1/Desktop/JSC/Learning/Testing/build/_deps/kokkos-src/bin/kokkos_launch_compiler /home/petricic1/Desktop/JSC/Learning/Testing/build/_deps/kokkos-src/bin/nvcc_wrapper /usr/bin/c++ /usr/bin/ar qc libimpl_git_version.a CMakeFiles/impl_git_version.dir/generated/Kokkos_Version_Info.cpp.o
+/home/petricic1/Desktop/JSC/Learning/Testing/build/_deps/kokkos-src/bin/kokkos_launch_compiler /home/petricic1/Desktop/JSC/Learning/Testing/build/_deps/kokkos-src/bin/nvcc_wrapper /usr/bin/c++ /usr/bin/ranlib libimpl_git_version.a

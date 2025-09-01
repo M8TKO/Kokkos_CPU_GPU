@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/petricic1/Desktop/JSC/Learning/Testing/build/_deps/kokkos-subbuild/CMakeFiles/kokkos-populate"
+		},
+		{
+			"file" : "/home/petricic1/Desktop/JSC/Learning/Testing/build/_deps/kokkos-subbuild/CMakeFiles/kokkos-populate.rule"
+		},
+		{
+			"file" : "/home/petricic1/Desktop/JSC/Learning/Testing/build/_deps/kokkos-subbuild/CMakeFiles/kokkos-populate-complete.rule"
+		},
+		{
+			"file" : "/home/petricic1/Desktop/JSC/Learning/Testing/build/_deps/kokkos-subbuild/kokkos-populate-prefix/src/kokkos-populate-stamp/kokkos-populate-build.rule"
+		},
+		{
+			"file" : "/home/petricic1/Desktop/JSC/Learning/Testing/build/_deps/kokkos-subbuild/kokkos-populate-prefix/src/kokkos-populate-stamp/kokkos-populate-configure.rule"
+		},
+		{
+			"file" : "/home/petricic1/Desktop/JSC/Learning/Testing/build/_deps/kokkos-subbuild/kokkos-populate-prefix/src/kokkos-populate-stamp/kokkos-populate-download.rule"
+		},
+		{
+			"file" : "/home/petricic1/Desktop/JSC/Learning/Testing/build/_deps/kokkos-subbuild/kokkos-populate-prefix/src/kokkos-populate-stamp/kokkos-populate-install.rule"
+		},
+		{
+			"file" : "/home/petricic1/Desktop/JSC/Learning/Testing/build/_deps/kokkos-subbuild/kokkos-populate-prefix/src/kokkos-populate-stamp/kokkos-populate-mkdir.rule"
+		},
+		{
+			"file" : "/home/petricic1/Desktop/JSC/Learning/Testing/build/_deps/kokkos-subbuild/kokkos-populate-prefix/src/kokkos-populate-stamp/kokkos-populate-patch.rule"
+		},
+		{
+			"file" : "/home/petricic1/Desktop/JSC/Learning/Testing/build/_deps/kokkos-subbuild/kokkos-populate-prefix/src/kokkos-populate-stamp/kokkos-populate-test.rule"
+		},
+		{
+			"file" : "/home/petricic1/Desktop/JSC/Learning/Testing/build/_deps/kokkos-subbuild/kokkos-populate-prefix/src/kokkos-populate-stamp/kokkos-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"kokkos-populate"
+		],
+		"name" : "kokkos-populate"
+	}
+}
