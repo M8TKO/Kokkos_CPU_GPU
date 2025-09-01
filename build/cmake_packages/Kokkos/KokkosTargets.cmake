@@ -1,1 +1,0 @@
-include(/home/petricic1/Desktop/JSC/Learning/Testing/build/_deps/kokkos-build/KokkosTargets.cmake)
